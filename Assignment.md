@@ -19,3 +19,4 @@ https://github.com/MunaDawood/-/blob/main/Screenshot_3.png
 8. If you choose to upload a file in a way you can do so by selecting the file and then uploading the file 
 ![](https://github.com/MunaDawood/-/blob/main/Screenshot_7.png)
 9. Finally, after uploading the file, click Save Changes to submit the assignment
+![](https://github.com/MunaDawood/-/blob/main/Screenshot_8.png)
