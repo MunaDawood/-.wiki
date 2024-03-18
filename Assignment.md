@@ -16,4 +16,4 @@ https://github.com/MunaDawood/-/blob/main/Screenshot_3.png
 ![](https://github.com/MunaDawood/-/blob/main/Screenshot_5.png)
 7. You can submit an assignment in two ways:1-Drag and drop 2-upload a file
 ![](https://github.com/MunaDawood/-/blob/main/Screenshot_6.png)
-8. If you choose to upload a file in a way that you can do it through
+8. If you choose to upload a file in a way you can do so by selecting the file and then uploading the file 
