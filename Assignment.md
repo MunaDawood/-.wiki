@@ -1,8 +1,8 @@
-Concept: What is an edugate? 
+What is an edugate? 
 ***
 Educate is an educational platform to help students access their materials and follow up on the assignments assigned to them by doctors
 
-Task : How to submit an assignment?
+How to submit an assignment?
 ***
 1. Open your Chrome browser.
 2. Navigate to the edugate Homepage
@@ -20,3 +20,11 @@ Task : How to submit an assignment?
 ![](https://github.com/MunaDawood/-/blob/main/Screenshot_7.png)
 9. Finally, after uploading the file, click Save Changes to submit the assignment
 ![](https://github.com/MunaDawood/-/blob/main/Screenshot_8.png)
+
+|information type||Description|
+---|---
+|concept||what is the edugate|
+---|---
+|Task||how to submit an assignment|
+---|---
+|Refrence||You can edit the assignment as long as the submission time has not expired|
